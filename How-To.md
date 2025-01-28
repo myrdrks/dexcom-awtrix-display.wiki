@@ -1,7 +1,8 @@
 - Clone this repository `git clone https://github.com/myrdrks/dexcom-awtrix-display`
 - `cd dexcom-awtrix-display`
-
-1. Create a Dexcom [Dexcon developer acccount](https://developer.dexcom.com/user/register)
-2. [Add](https://developer.dexcom.com/account/apps) a new app
-3. Copy _Client ID_ and _Client Secret_
-4. If you know your IP address enter at _Redirect URI_ e.g. http://192.168.178.123:3000/dexcom
+- Copy `example.env` file to `.env` in the project root
+- Create a Dexcom [Dexcon developer acccount](https://developer.dexcom.com/user/register)
+- [Add](https://developer.dexcom.com/account/apps) a new app
+- Copy _Client ID_ and _Client Secret_ to your `.env` file
+- Update _Redirect URI_ with your local IP address e.g. http://192.168.178.123:3000/dexcom
+- Add this URL as CALLBACK_URL in yout `.env` file
