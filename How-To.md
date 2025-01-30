@@ -29,3 +29,5 @@ Example output:
 * If DISPLAY_QR_CODE=true, you can scan the displayed QR Code with your phone. Alternatively, open the shown URL.
 * Authenticate in the app to be redirected to the Docker container's address.
 * Ensure your phone and Docker container share the same network.
+
+Please be aware that if you're using Portainer, the QR code might be made unreadable due to the console output's line height. In this case, resort to using the URL directly.
