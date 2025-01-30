@@ -4,5 +4,5 @@
 - Create a Dexcom [Dexcon developer acccount](https://developer.dexcom.com/user/register)
 - [Add](https://developer.dexcom.com/account/apps) a new app
 - Copy _Client ID_ and _Client Secret_ to your `.env` file
-- Update _Redirect URI_ with your local IP address e.g. http://192.168.178.123:3000/dexcom
+- Update _Redirect URI_ with your local IP address where the docker container is running. e.g. http://192.168.178.123:3000/dexcom
 - Add this URL as CALLBACK_URL in yout `.env` file
